@@ -1,0 +1,33 @@
+name: Generate Koi Pond
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  koi:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Generate koi pond
+        uses: MemeGamer/git-koi-pixel@v1
+        with:
+          login: Amitoshdeep
+          output: koi/pond.gif
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add koi/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update koi pond"
+            git push
+          fi
