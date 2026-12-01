@@ -10,11 +10,12 @@
 
 | Category | Technologies |
 |:--|:--|
-| **Languages** | JavaScript (ES6+), TypeScript, Python |
-| **Frontend** | React.js, Next.js, Tailwind CSS |
-| **Backend** | Node.js, Express.js, REST APIs |
-| **Databases & Caching** | MongoDB, PostgreSQL, MySQL, Redis |
-| **Infrastructure & DevOps** | Linux, Docker, AWS, CI/CD, GitHub Actions |
+| **Languages** | JavaScript (ES6+), TypeScript, Python, SQL |
+| **Frontend** | React.js, Next.js, Redux Toolkit, Tailwind CSS |
+| **Backend** | Node.js, Express.js, FastAPI, REST APIs |
+| **Databases & Caching** | MongoDB, PostgreSQL, MySQL, SQLite, Redis |
+| **ORMs & Validation** | Mongoose, Prisma, SQLAlchemy, Pydantic |
+| **Infrastructure & DevOps** | Linux, Docker, AWS EC2, Nginx, CI/CD, GitHub Actions |
 | **Tools & Platforms** | Git, Postman, Vercel, Netlify |
 
 ---
