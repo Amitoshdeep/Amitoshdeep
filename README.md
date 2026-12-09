@@ -38,17 +38,4 @@ Outside development, you'll probably find me exploring technology, reading books
 
 *よろしくお願いします (Yoroshiku onegaishimasu) · Thanks for stopping by!*
 
-<!-- <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Amitoshdeep/Amitoshdeep/arcade-output/pacman-contribution-graph-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Amitoshdeep/Amitoshdeep/arcade-output/pacman-contribution-graph.svg"
-  />
-  <img
-    alt="Pac-Man contribution graph"
-    src="https://raw.githubusercontent.com/Amitoshdeep/Amitoshdeep/arcade-output/pacman-contribution-graph.svg"
-  />
-</picture> -->
+[![Amitoshdeep's GitHubCard](https://githubcard.com/Amitoshdeep.svg?d=5vZ0zgGVEHZ_)](https://githubcard.com/Amitoshdeep/card?utm_source=github&utm_medium=readme)
