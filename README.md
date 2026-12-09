@@ -37,5 +37,3 @@ Outside development, you'll probably find me exploring technology, reading books
 ---
 
 *よろしくお願いします (Yoroshiku onegaishimasu) · Thanks for stopping by!*
-
-[![Amitoshdeep's GitHubCard](https://githubcard.com/Amitoshdeep.svg?d=5vZ0zgGVEHZ_)](https://githubcard.com/Amitoshdeep/card?utm_source=github&utm_medium=readme)
